@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ragscope"
+version = "0.1.0"
+description = "RAG run-log analyzer: recall@k, MRR, citation coverage, abstention, latency percentiles, score-drift PSI, regression alerts and a self-contained HTML dashboard, standard library only"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["ragscope"]
